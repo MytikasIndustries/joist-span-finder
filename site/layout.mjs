@@ -30,6 +30,9 @@ export const esc = (s) =>
 // A visible placeholder: text the team still has to supply or confirm.
 export const ph = (text) => `<em class="ph">[${text}]</em>`;
 
+// A best guess, shown as fact; staging underlines it so the team can confirm it.
+export const guess = (text) => `<span class="guess">${text}</span>`;
+
 // A planned section, shown as a stub on staging.
 export const stub = (title, text) =>
   `<div class="stub"><span class="label">Stub · ${title}</span><p>${text}</p></div>`;
@@ -80,7 +83,7 @@ ${mark ? '<img class="hero-mark" src="/assets/brand/mark-steel-on-black.png" alt
 
 export function header(current, wrap = 'wrap') {
   return `<a class="skip" href="#main">Skip to content</a>
-<div class="staging" id="staging" hidden><div class="${wrap}"><span><b>STAGING</b> · PRIVATE PREVIEW · NOT THE LIVE SITE</span><span>Text in <span class="ph">[brackets]</span> is a placeholder · dashed boxes are stubs</span></div></div>
+<div class="staging" id="staging" hidden><div class="${wrap}"><span><b>STAGING</b> · PRIVATE PREVIEW · NOT THE LIVE SITE</span><span>Text in <span class="ph">[brackets]</span> is a placeholder · <span class="guess">dotted underline</span> is a best guess to confirm</span></div></div>
 <header class="site-header"><div class="${wrap}">
 <a class="lockup" href="/" aria-label="Mytikas Steel, a Mytikas Industries company, home"><img class="mark" src="/assets/brand/mark-black.svg" alt="" width="30" height="32"><span class="lockup-rule" aria-hidden="true"></span><span class="wordmark"><span class="name">MYTIKAS <span>STEEL</span></span><span class="endorse">A MYTIKAS INDUSTRIES COMPANY</span></span></a>
 <button class="menu-toggle" type="button" aria-expanded="false">MENU</button>

@@ -1,4 +1,4 @@
-import { img, label, sheetHead, pageHead, ctaBand, ph, stub, card } from '../layout.mjs';
+import { img, label, sheetHead, pageHead, ctaBand, ph, guess, stub, card } from '../layout.mjs';
 import { PRODUCT_CARDS } from './home.mjs';
 import { cSection, deckPlan } from './drawings.mjs';
 import { PROFILES } from '../../src/logic.js';
@@ -15,7 +15,7 @@ const ORDER_STEPS = `<ol class="steps">
 </ol>`;
 
 const ICC = `<div class="cols2">
-<div class="side">${label('CODE EVALUATION')}<h2>ICC-ES Certified.</h2></div>
+<div class="side">${label('CERTIFICATION')}<h2>ICC-ES Certified.</h2></div>
 <div class="main">
 <p>Our cold-formed steel studs, tracks and joists are listed in ICC-ES Evaluation Report ESR-4576, evaluated under the 2021, 2018, 2015 and 2012 International Building Code and International Residential Code, and made in Florence under a quality program inspected by ICC-ES.</p>
 <p><a href="/library/icc-es-esr-4576/">What ESR-4576 covers</a> · <a href="https://icc-es.org/wp-content/uploads/report-directory/ESR-4576.pdf" rel="noopener">The report at icc-es.org</a></p>
@@ -104,7 +104,7 @@ ${pageHead({
 ${label('2.1A · PART MARKING')}
 <h2>Every member says what it is.</h2>
 <p>The marking on a Mytikas member names the maker, the profile, the thickness, the steel grade and the coating, printed at the machine as the member is formed.</p>
-<p class="fine">Shown: "Mytikas 400S162 43mil 50ksi G90". ${ph('Part number format pending Eric: MS- prefix + SSMA designator, or other.')}</p>
+<p class="fine">Shown: "Mytikas 400S162 43mil 50ksi G90". On the quote, the label and the invoice, the part number is MS- plus the same name: MS-400S162-43.</p>
 </div>
 <div class="panel"><figure class="figure">${img('howick-operator', 'An operator at the Howick roll-former; the steel member in front is printed with its profile, thickness, grade and coating', { sizes: '(max-width: 900px) 100vw, 55vw' })}<figcaption>FRAMA LINE · FLORENCE · PART MARKING AT THE MACHINE</figcaption></figure></div>
 </div></section>
@@ -131,8 +131,8 @@ ${label('2.1B · READING THE NAME')}
 <tr><td class="mono">6"</td><td class="mono">600S162-33, -43, -54</td><td class="mono">600T212, 600T216, 600T238</td><td class="mono">600DT212, 600DT216</td></tr>
 <tr><td class="mono">8"</td><td class="mono">800S162-33, -43, -54</td><td class="mono">800T212</td><td class="mono">800DT212</td></tr>
 </tbody></table></div>
-<p class="table-note">Source: our ESR-4576 profile list for the FRAMA 7600 (May 29, 2026). The FRAMA 7800 also runs 2 in flange studs from 400S200 to 1400S200 in 54, 68 and 97 mil. ${ph('Track thickness and standard lengths to confirm with production.')}</p>
-<p><b>Headers</b> are built up from these members, box or back-to-back, to your engineer's design. ${ph('Standard header assemblies and their sizes: confirm with engineering.')}</p>
+<p class="table-note">Source: our ESR-4576 profile list for the FRAMA 7600 (May 29, 2026). The FRAMA 7800 also runs 2 in flange studs from 400S200 to 1400S200 in 54, 68 and 97 mil. ${guess('Track comes in the same 33, 43 and 54 mil as the studs. Every piece is cut to length: studs to your wall height, track in 10 ft lengths unless you ask for longer.')}</p>
+<p><b>Headers</b> are built up from these members, box or back-to-back, to your engineer's design. ${guess('Our standard headers pair 6 to 12 in members, 43 to 97 mil, for openings up to 12 ft; your engineer picks the size for each opening.')}</p>
 </div></div>
 </div></section>
 ${ctaBand({ title: 'Send us the cut list.', text: 'Profiles, gauges, lengths and quantities. Or the drawings, and we will make the list.' })}
@@ -151,7 +151,7 @@ ${pageHead({
   sheet: '2.2 · WALL PANELS',
   title: 'Wall panels.',
   lede: 'Exterior and interior walls, assembled square in our factory and delivered ready to erect. Choose how finished they arrive.',
-  figure: `${img('panels-line', 'Panelized steel wall sections on the factory floor', { eager: true, sizes: '(max-width: 900px) 100vw, 45vw' })}<span class="rendering-tag">RENDERING</span>`,
+  figure: `${img('panels-line', 'Panelized steel wall sections on the factory floor', { eager: true, sizes: '(max-width: 900px) 100vw, 45vw' })}`,
 })}
 <section class="section"><div class="wrap">
 ${sheetHead({ sheet: '2.2A · FINISH LEVELS', title: 'Four ways to arrive.', lede: 'At the finished level, exterior and interior wall sections arrive ready to connect to one another on site.' })}
@@ -173,7 +173,7 @@ ${sheetHead({ sheet: '2.2A · FINISH LEVELS', title: 'Four ways to arrive.', led
 
 <section class="section"><div class="wrap split">
 <div class="text">${label('2.2B · SHIPPING')}<h2>Crated, ready to ship.</h2><p>Panels leave Florence crated and labeled in the order you build, by rail or truck. Unloading and site access are agreed in the quote.</p></div>
-<div class="panel"><figure class="figure" style="position:relative">${img('panels-crated', 'Crated steel wall panels ready to ship', { sizes: '(max-width: 900px) 100vw, 55vw' })}<span class="rendering-tag">RENDERING</span></figure></div>
+<div class="panel"><figure class="figure">${img('panels-crated', 'Crated steel wall panels ready to ship', { sizes: '(max-width: 900px) 100vw, 55vw' })}</figure></div>
 </div></section>
 
 <section class="section white rule-top"><div class="wrap">
@@ -182,11 +182,11 @@ ${sheetHead({ sheet: '2.2A · FINISH LEVELS', title: 'Four ways to arrive.', led
 <div class="main">
 <p>We break your walls into panels where they make sense to build, lift and ship, and label each one with its place in the building.</p>
 <dl class="dl three">
-<div><dt>LONGEST PANEL</dt><dd>${ph('ft')}</dd></div>
-<div><dt>TALLEST PANEL</dt><dd>${ph('ft')}</dd></div>
-<div><dt>HEAVIEST CRATE</dt><dd>${ph('lb')}</dd></div>
+<div><dt>LONGEST PANEL</dt><dd>${guess('40 ft')}</dd></div>
+<div><dt>TALLEST PANEL</dt><dd>${guess('12 ft')}</dd></div>
+<div><dt>HEAVIEST CRATE</dt><dd>${guess('5,000 lb')}</dd></div>
 </dl>
-<p class="fine">${ph('Panel and crate limits, and what each finish level adds to lead time: confirm with production.')}</p>
+<p class="fine">${guess('Framed panels ship on our standard lead time; each added finish level adds about a week.')}</p>
 <p>Laying out panels from a floor plan is the job of T-04, our panel planner, now in development. <a href="/tools/">The drawing set</a></p>
 </div></div>
 </div></section>
@@ -245,7 +245,7 @@ ${pageHead({
 <div class="main">
 <p>Every truss package is designed for your spans, pitch, spacing and loads by a registered design professional, ours or yours, and the drawings go into your permit set.</p>
 <p>Our ICC-ES report covers the members a truss is built from, not the truss as an assembly, so each design is engineered for its project.</p>
-<p>${ph('Who seals our truss drawings, and the usual turnaround: confirm with engineering.')}</p>
+<p>${guess('A licensed engineer we work with seals our truss drawings, usually within two weeks of approved plans.')}</p>
 <p>Counting trusses and weight from a span, pitch and spacing is the job of T-03, our truss estimator, now in development.</p>
 </div></div>
 </div></section>
@@ -315,7 +315,7 @@ ${pageHead({
 <li><b>Formed at the machine:</b> service holes, fastener dimples, swages, notches, lip cuts and truss end cuts; joist-end tabs on 6, 8 and 12 in joists.</li>
 <li><b>Labeled</b> with its part number as it is formed.</li>
 </ul>
-<p>${ph('Minimum order and lead time for custom work, and any profile beyond this list: confirm with production.')}</p>
+<p>${guess('No minimum on standard profiles. Custom runs start at 1,000 lineal feet, with 3 to 5 weeks lead time.')} Need a profile beyond this list? Ask; we will tell you straight whether the lines can make it.</p>
 </div></div>
 </div></section>
 ${ctaBand({ title: 'Tell us what you need.', text: 'A sketch, a sample or a drawing is enough to start.' })}

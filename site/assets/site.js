@@ -4,6 +4,7 @@
   if (location.hostname !== 'mytikassteel.com') {
     const r = document.getElementById('staging');
     if (r) r.hidden = false;
+    document.documentElement.classList.add('is-staging');
   }
 
   // Phone menu.

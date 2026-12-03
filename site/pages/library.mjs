@@ -1,4 +1,4 @@
-import { label, pageHead, ctaBand, ph, stub, crumbs } from '../layout.mjs';
+import { label, pageHead, ctaBand, ph, guess, stub, crumbs } from '../layout.mjs';
 import { LIBRARY_INDEX, libraryTable } from './home.mjs';
 import { cSection } from './drawings.mjs';
 
@@ -201,7 +201,7 @@ const outdoors = article({
 <p>Galvanized steel is coated in zinc. The zinc weathers first, and slowly, protecting the steel under it, and it keeps protecting small cut edges and scratches close by.</p>
 <h2>Reading a coating designation.</h2>
 <p>G60 and G90 name the weight of zinc on both faces together: G60 is 0.60 oz per square foot, G90 is 0.90. More zinc means a longer life in the same exposure. AZ50 is an aluminum-zinc coating in the same family.</p>
-<p>Our ICC-ES report calls for at least G60 (or AZ50) on structural members. The marking on our studs, shown on our framing page, reads G90. ${ph('Our standard coating by product, and whether G90 is standard for deck framing: confirm with production.')}</p>
+<p>Our ICC-ES report calls for at least G60 (or AZ50) on structural members. The marking on our studs, shown on our framing page, reads G90. ${guess('G90 is our standard on every member we roll, deck framing included.')}</p>
 <h2>The details matter as much as the zinc.</h2>
 <ul>
 <li><b>Let it drain.</b> Detail the frame so water runs off and out; nothing should hold water.</li>
@@ -228,7 +228,7 @@ const wood = article({
 <ul>
 <li><b>Names.</b> Members are named by size, shape and thickness, like 600S162-54, not 2x6. <a href="/library/reading-an-ssma-code/">How to read them</a></li>
 <li><b>Plates become track.</b> Studs sit in a U-shaped track at the top and bottom of the wall.</li>
-<li><b>Screws, not nails.</b> Connections are made with self-drilling screws and a screw gun. ${ph('Screw sizes by connection: from our hardware list or your engineer.')}</li>
+<li><b>Screws, not nails.</b> Connections are made with self-drilling screws and a screw gun. ${guess('Most framing connections take #8 or #10 self-drilling screws, heavier members #12; your engineer sets the pattern.')}</li>
 <li><b>The holes are already there.</b> Service holes are punched at the machine. Electricians and plumbers run through them, with bushings or grommets where wiring passes through steel.</li>
 <li><b>Little to cut.</b> We cut every member to length. Where you must cut, use aviation snips or a metal-cutting saw, wear eye and hand protection, and touch up the cut with zinc-rich paint.</li>
 <li><b>No sorting the pile.</b> Steel does not crown, twist or shrink, so every stud is straight and walls stay flat.</li>

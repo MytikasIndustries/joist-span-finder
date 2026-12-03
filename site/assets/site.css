@@ -422,3 +422,7 @@ a.card .foot { border-top-color: var(--ink); }
 .cta-band .hero-mark { width: auto; height: 240px; flex: none; }
 @media (max-width: 900px) { .cta-band .hero-mark { height: 200px; } }
 @media (max-width: 420px) { .site-header .wrap { gap: 12px; } .lockup { gap: 10px; } .lockup .mark { height: 28px; } .lockup-rule { display: none; } .wordmark .name { letter-spacing: 0.24em; font-size: 15px; } .wordmark .endorse { font-size: 9px; letter-spacing: 0.1em; } }
+
+/* Best guesses: plain text on the live site, underlined on staging until confirmed */
+.is-staging .guess, .staging .guess { text-decoration: underline dotted #ff5b1f; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+@media (max-width: 700px) { .spec .pn { display: none; } .spec.prices th, .spec.prices td { padding-left: 12px; padding-right: 12px; } }

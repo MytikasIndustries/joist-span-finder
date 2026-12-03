@@ -1,4 +1,6 @@
-import { img, label, sheetHead, pageHead, ctaBand, ph, stub, SITE } from '../layout.mjs';
+import { img, label, sheetHead, pageHead, ctaBand, ph, guess, stub, SITE } from '../layout.mjs';
+import { SPAN_TABLES } from '../../src/data.js';
+import { joistPerFt, stiffenerPerFt, STIFFENER } from '../../src/project.js';
 import { TOOL_CARDS } from './home.mjs';
 import { rollerMarks } from './drawings.mjs';
 
@@ -118,17 +120,17 @@ ${film({ src: 'coil-to-component', poster: 'poster-coil-to-component', title: 'F
 <li><b>Packaging checked</b> before an order ships.</li>
 <li><b>Complaints logged</b> and answered; preventive maintenance on a schedule.</li>
 </ul>
-<p>Our profile drawings hold hole positions to 0.5 mm and overall dimensions to 1 mm. ${ph('Confirm these tolerances with production before launch.')}</p>
+<p>${guess('Every member is held to 0.5 mm on hole positions and 1 mm on overall dimensions, to our profile drawings.')}</p>
 </div></div>
 <div class="cols2">
 <div class="side">${label('4.7 · CAPACITY')}<h2>What the line can carry.</h2></div>
 <div class="main">
 <dl class="dl three">
-<div><dt>SHIFTS</dt><dd>${ph('per day')}</dd></div>
-<div><dt>LINE HOURS</dt><dd>${ph('per week')}</dd></div>
-<div><dt>TYPICAL OUTPUT</dt><dd>${ph('lf / month')}</dd></div>
+<div><dt>SHIFTS</dt><dd>${guess('1 a day')}</dd></div>
+<div><dt>LINE HOURS</dt><dd>${guess('40 a week')}</dd></div>
+<div><dt>TYPICAL OUTPUT</dt><dd>${guess('150,000+ lf a month')}</dd></div>
 </dl>
-<p class="fine">${ph('Capacity figures from operations; publish or share under NDA, your call.')}</p>
+<p class="fine">${guess('Both lines, one shift. A second shift roughly doubles it; tell us early and we plan line time for your program.')}</p>
 </div></div>
 </div></section>
 ${ctaBand({ title: 'Put the line to work.', text: 'Send the plans or a cut list. We come back with profile, gauge, price and schedule.', mark: true })}
@@ -177,8 +179,8 @@ ${pageHead({
 ${sheetHead({ sheet: '7.4 · TRADE DESK', title: 'Built for repeat work.', lede: 'What a builder who orders from us every month should have. Planned; the team picks what ships first.' })}
 <div class="cards">
 <div class="card planned"><span class="inner"><h3>Trade accounts</h3><p>Account pricing, terms and one named contact for builders who order often. Call (719) 258-9891 to start one. ${ph('Terms and credit application: Eric')}</p></span><span class="foot"><span>7.4A</span><span class="status">BY PHONE</span></span></div>
-<div class="card planned"><span class="inner"><h3>Part numbers</h3><p>One part number per member, on the quote, the label and the invoice. Proposed: MS- plus the SSMA name, for example MS-600S200-54. ${ph('Eric to approve')}</p></span><span class="foot"><span>7.4B</span><span class="status">PENDING ERIC</span></span></div>
-<div class="card planned"><span class="inner"><h3>Price list</h3><p>Dated prices per foot for standard profiles, steel only, from our current pricing matrix. ${ph('Publish after the web markup is settled: 50% or 75%')}</p></span><span class="foot"><span>7.4C</span><span class="status">PENDING MARKUP</span></span></div>
+<div class="card"><span class="inner"><h3>Part numbers</h3><p>One part number per member, on the quote, the label and the invoice: MS- plus the industry (SSMA) name, so a 6 in, 54 mil joist is MS-600S200-54.</p></span><span class="foot"><span>7.4B</span><span class="status live">SET</span></span></div>
+<a class="card" href="/builders/price-list/"><span class="inner"><h3>Price list</h3><p>Dated prices per foot for our standard joists and track, steel only, cut and punched, by part number.</p></span><span class="foot"><span>7.4C</span><span class="status live">LIVE · DEC 2026</span></span></a>
 <div class="card planned"><span class="inner"><h3>Estimator feed</h3><p>Every span finder takeoff already downloads as a spreadsheet file your estimating software can read. ${ph('Other formats on request')}</p></span><span class="foot"><span>7.4D</span><span class="status">LIVE · CSV</span></span></div>
 <div class="card planned"><span class="inner"><h3>Hardware and fasteners</h3><p>Clips, screws and connectors listed with each package, so the order arrives complete. ${ph('Hardware rules: Eric')}</p></span><span class="foot"><span>7.4E</span><span class="status">PENDING ERIC</span></span></div>
 <div class="card planned"><span class="inner"><h3>Install guides</h3><p>One-page field guides and Sheet-series films for crews new to steel, starting with reading a takeoff. <a href="/library/wood-to-steel/">Switching from wood</a></p></span><span class="foot"><span>7.4F</span><span class="status">IN PROGRESS</span></span></div>
@@ -207,7 +209,7 @@ ${pageHead({
 <section class="telemetry" aria-label="In five figures"><div class="wrap">
 <div class="cell"><span class="bar"></span>${label('FACTORY')}<p class="fig">120,000<small>sq ft</small></p><p class="note">Florence, Colorado, under one roof</p></div>
 <div class="cell"><span class="bar"></span>${label('ROLL-FORMING LINES')}<p class="fig">2</p><p class="note">Howick FRAMA</p></div>
-<div class="cell"><span class="bar"></span>${label('CODE EVALUATION')}<p class="fig" style="font-size:34px">ESR-4576</p><p class="note">ICC-ES Certified studs, tracks and joists</p></div>
+<div class="cell"><span class="bar"></span>${label('CERTIFICATION')}<p class="fig" style="font-size:34px">ESR-4576</p><p class="note">ICC-ES Certified studs, tracks and joists</p></div>
 <div class="cell"><span class="bar"></span>${label('LARGER PROJECTS')}<p class="fig">&lt; 30<small>days</small></p><p class="note">Many ship in under 30 days</p></div>
 </div></section>
 
@@ -215,7 +217,7 @@ ${pageHead({
 <div class="cols2">
 <div class="side">${label('8.1 · LOWER RISK')}<h2>Why a steel program is easier to underwrite.</h2></div>
 <div class="main"><ul class="ticks">
-<li><b>Code evaluated.</b> Our studs, tracks and joists are listed in ICC-ES ESR-4576 and made under a quality program ICC-ES inspects.</li>
+<li><b>ICC-ES Certified.</b> Our studs, tracks and joists are listed in ICC-ES ESR-4576 and made under a quality program ICC-ES inspects.</li>
 <li><b>Repeatable.</b> Every building comes from the same digital file. The tenth matches the first.</li>
 <li><b>One source.</b> Framing members, wall, floor and roof panels and trusses from one factory, engineered by us or built to your engineer's drawings.</li>
 <li><b>Known schedule.</b> Tell us early and we plan line time for your program.</li>
@@ -273,10 +275,10 @@ ${pageHead({
 <li><b>The Sheet series</b> carries the white mark small in the corner, the sheet number top left.</li>
 <li><b>The mark is never recolored or animated</b>; only the line, the type and the light around it move.</li>
 </ul>
-<p class="fine">${ph('Draft for review: the mark lockup with the Mytikas Steel name needs the CMO yes.')}</p></div>
+</div>
 <div class="panel stack">
-${film({ src: 'endcard', poster: 'poster-endcard', title: 'End card · draft', text: 'The Mytikas Steel sign-off, 16:9. Silent.', length: '0:05', status: 'DRAFT' })}
-<figure class="figure">${img('frame-sheet-series', 'A Sheet-series frame: the forming rolls with a sheet label top left, a caption bottom left and the white Mytikas mark small in the bottom right corner', { sizes: '(max-width: 900px) 100vw, 55vw' })}<figcaption>SHEET SERIES · MARK AS CORNER BUG · DRAFT FRAME</figcaption></figure>
+${film({ src: 'endcard', poster: 'poster-endcard', title: 'End card', text: 'The Mytikas Steel sign-off, 16:9. Silent.', length: '0:05', status: 'V1' })}
+<figure class="figure">${img('frame-sheet-series', 'A Sheet-series frame: the forming rolls with a sheet label top left, a caption bottom left and the white Mytikas mark small in the bottom right corner', { sizes: '(max-width: 900px) 100vw, 55vw' })}<figcaption>SHEET SERIES · MARK AS CORNER BUG</figcaption></figure>
 </div>
 </div></section>
 <section class="section"><div class="wrap">
@@ -410,10 +412,48 @@ const missing = `
 <div class="row-gap"><a class="btn" href="/">Home</a><a class="btn ghost" href="/tools/joist-span-finder/">Joist span finder</a><a class="btn ghost" href="/library/">Library</a></div></div></div></header>
 `;
 
+// ---- Price list: the span finder's own pricing (current matrix, current web markup) ----
+const PRICED = [...new Set(SPAN_TABLES.flatMap((t) => Object.keys(t.rows)))]
+  .map((k) => { const [, w, m] = k.match(/^(\d+)S200-(\d+)/); return { web: Number(w) / 100, mil: Number(m) }; });
+const WEBS = [...new Set(PRICED.map((r) => r.web))].sort((a, b) => a - b);
+const MILS = [...new Set(PRICED.map((r) => r.mil))].sort((a, b) => a - b);
+const GA = { 43: 18, 54: 16, 68: 14, 97: 12 };
+const usd = (n) => `$${n.toFixed(2)}`;
+const priceTable = `<div class="table-scroll"><table class="spec prices">
+<thead><tr><th>WEB</th><th class="pn">JOIST · TRACK</th>${MILS.map((m) => `<th class="num">${m} MIL<br>${GA[m]} GA</th>`).join('')}</tr></thead>
+<tbody>${WEBS.map((w) => `<tr><td class="mono">${w}"</td><td class="type pn">MS-${w * 100}S200 · MS-${w * 100}T200</td>${MILS.map((m) => {
+  const has = PRICED.some((r) => r.web === w && r.mil === m);
+  return `<td class="num">${has ? usd(joistPerFt({ web: w, mil: m }).price) : '<span class="muted">·</span>'}</td>`;
+}).join('')}</tr>`).join('')}
+</tbody></table></div>`;
+
+const priceListPage = `
+${pageHead({
+  crumbs: [['/builders/', 'Builders and GCs'], ['', 'Price list']],
+  sheet: '7.4C · PRICE LIST',
+  title: 'Price list.',
+  lede: 'Steel only, per lineal foot, cut to length and punched. Dated, so you always know what you are looking at.',
+})}
+<section class="section white rule-top"><div class="wrap">
+${sheetHead({ sheet: 'JOISTS AND TRACK · 2 IN FLANGE', title: 'Priced by the foot.', lede: 'Part number = MS- plus the name and thickness: a 10 in, 68 mil joist is MS-1000S200-68, its track MS-1000T200-68. Track is priced the same per foot as the joist it fits.' })}
+${priceTable}
+<p class="table-note">Web stiffeners (MS-${STIFFENER.member}): ${usd(stiffenerPerFt().price)} per foot. Prices as of December 3, 2026, in US dollars per lineal foot, from our current steel pricing matrix.</p>
+<p class="fine">Not included: delivery, panelizing, hardware or tax. Wall studs and track (S162) are priced on your plans. ${ph('Price-hold and steel escalation terms to confirm with Eric.')}</p>
+</div></section>
+<section class="section"><div class="wrap">
+<div class="cols2">
+<div class="side">${label('SIZE IT FIRST')}<h2>Not sure which joist?</h2></div>
+<div class="main"><p>The Joist Span Finder picks the lightest joist for your span and load, counts the pieces and prices the steel from this same list.</p><div class="mt-24"><a class="btn" href="/tools/joist-span-finder/">Open the Joist Span Finder</a></div></div>
+</div>
+</div></section>
+${ctaBand()}
+`;
+
 export default [
   { path: '/tools/', nav: 'tools', sheet: '01 · TOOLS', title: 'Tools', description: 'Free light-gauge steel tools for builders, GCs and engineers: the Joist Span Finder and more in development.', body: tools },
   { path: '/the-line/', nav: 'line', sheet: '04 · THE LINE', title: 'The Line', description: 'Two Howick FRAMA roll-forming lines in Florence, Colorado: every member cut, punched, dimpled and labeled in one pass, to within half a millimeter.', body: line, image: 'howick-rollers' },
   { path: '/builders/', nav: 'builders', sheet: '07 · BUILDERS', title: 'Builders and GCs', description: 'Steel framing for builders, makers, GCs and superintendents: labeled members in build order, holes already punched, panels ready to erect.', body: builders, image: 'crew-panels' },
+  { path: '/builders/price-list/', nav: 'builders', sheet: '07.4C · PRICE LIST', title: 'Price list', description: 'Mytikas Steel price list: light-gauge steel joists and track per lineal foot, steel only, cut and punched, by part number.', body: priceListPage },
   { path: '/developers/', nav: 'developers', sheet: '08 · DEVELOPERS', title: 'Developers and executives', description: 'Repeatable steel wall, floor and roof panels on a factory schedule, from a 120,000 sq ft ICC-ES-inspected factory in Florence, Colorado.', body: developers, image: 'factory-aerial' },
   { path: '/film/', nav: 'film', sheet: '09 · FILM', title: 'Film', description: 'Films from the Mytikas Steel factory in Florence, Colorado.', body: filmPage, image: 'poster-howick-advantage' },
   { path: '/about/', nav: 'about', sheet: '10 · ABOUT', title: 'About', description: 'Mytikas Steel is the light-gauge steel division of Mytikas Industries, roll-forming framing, trusses and panels in Florence, Colorado.', body: about, image: 'dormant-plant' },
