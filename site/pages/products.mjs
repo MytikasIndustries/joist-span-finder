@@ -120,8 +120,20 @@ ${label('2.1B · READING THE NAME')}
 <div class="panel">${label('JOIST PROFILES · S200')}<div style="height:14px"></div>${profileTable}</div>
 </div></section>
 
-<section class="section tight"><div class="wrap">
-${stub('Stud, track and header tables', 'Stud and track profiles by width and thickness, header assemblies and standard lengths, with weights. To come from the production profile list.')}
+<section class="section white rule-top"><div class="wrap">
+<div class="cols2">
+<div class="side">${label('2.1C · STUDS AND TRACK · S162')}<h2>Walls, from 3.5 to 8 in.</h2><p>Roll-formed on our FRAMA 7600 with a 1-5/8 in flange, in 20, 18 and 16 gauge (33, 43 and 54 mil), from 33, 50 or 80 ksi steel with at least a G60 or AZ50 coating. Every profile here is listed under ICC-ES ESR-4576.</p></div>
+<div class="main"><div class="table-scroll"><table class="spec">
+<thead><tr><th>WEB</th><th>STUDS</th><th>TRACK</th><th>DEFLECTION TRACK</th></tr></thead>
+<tbody>
+<tr><td class="mono">3.5"</td><td class="mono">350S162-33, -43, -54</td><td class="mono">362T212, 362T216</td><td class="mono">362DT212, 362DT216</td></tr>
+<tr><td class="mono">4"</td><td class="mono">400S162-33, -43, -54</td><td class="mono">400T200, 400T212</td><td class="mono">400DT200, 400DT212, 400DT250</td></tr>
+<tr><td class="mono">6"</td><td class="mono">600S162-33, -43, -54</td><td class="mono">600T212, 600T216, 600T238</td><td class="mono">600DT212, 600DT216</td></tr>
+<tr><td class="mono">8"</td><td class="mono">800S162-33, -43, -54</td><td class="mono">800T212</td><td class="mono">800DT212</td></tr>
+</tbody></table></div>
+<p class="table-note">Source: our ESR-4576 profile list for the FRAMA 7600 (May 29, 2026). The FRAMA 7800 also runs 2 in flange studs from 400S200 to 1400S200 in 54, 68 and 97 mil. ${ph('Track thickness and standard lengths to confirm with production.')}</p>
+<p><b>Headers</b> are built up from these members, box or back-to-back, to your engineer's design. ${ph('Standard header assemblies and their sizes: confirm with engineering.')}</p>
+</div></div>
 </div></section>
 ${ctaBand({ title: 'Send us the cut list.', text: 'Profiles, gauges, lengths and quantities. Or the drawings, and we will make the list.' })}
 `;
@@ -164,9 +176,19 @@ ${sheetHead({ sheet: '2.2A · FINISH LEVELS', title: 'Four ways to arrive.', led
 <div class="panel"><figure class="figure" style="position:relative">${img('panels-crated', 'Crated steel wall panels ready to ship', { sizes: '(max-width: 900px) 100vw, 55vw' })}<span class="rendering-tag">RENDERING</span></figure></div>
 </div></section>
 
-<section class="section tight"><div class="wrap stack">
-${stub('Panel limits', 'Largest panel we build and ship, weights per panel and per crate, and what each finish level adds to lead time. To confirm with production.')}
-${stub('T-04 Panel planner', 'Lay out flat-pack wall panels from a floor plan, with a panel count and schedule. In development.')}
+<section class="section white rule-top"><div class="wrap">
+<div class="cols2">
+<div class="side">${label('2.2C · PANEL SIZES')}<h2>Sized to your plans, and to the truck.</h2></div>
+<div class="main">
+<p>We break your walls into panels where they make sense to build, lift and ship, and label each one with its place in the building.</p>
+<dl class="dl three">
+<div><dt>LONGEST PANEL</dt><dd>${ph('ft')}</dd></div>
+<div><dt>TALLEST PANEL</dt><dd>${ph('ft')}</dd></div>
+<div><dt>HEAVIEST CRATE</dt><dd>${ph('lb')}</dd></div>
+</dl>
+<p class="fine">${ph('Panel and crate limits, and what each finish level adds to lead time: confirm with production.')}</p>
+<p>Laying out panels from a floor plan is the job of T-04, our panel planner, now in development. <a href="/tools/">The drawing set</a></p>
+</div></div>
 </div></section>
 ${ctaBand({ title: 'Send us the walls.', text: 'A floor plan is enough to start. Tell us the finish level and we come back with a panel schedule and a price.' })}
 `;
@@ -217,9 +239,15 @@ ${pageHead({
 </ul></div>
 <div class="panel"><figure class="figure">${img('trusses-stacked', 'Assembled steel roof trusses stacked on the factory floor, each member printed with its part number', { sizes: '(max-width: 900px) 100vw, 55vw' })}<figcaption>TRUSSES STACKED FOR SHIPPING · FLORENCE</figcaption></figure></div>
 </div></section>
-<section class="section tight"><div class="wrap stack">
-${stub('Truss engineering', 'Who designs and seals truss drawings, and the turnaround. To confirm with engineering.')}
-${stub('T-03 Truss estimator', 'Span, pitch and spacing to a truss count and weight. In development.')}
+<section class="section white rule-top"><div class="wrap">
+<div class="cols2">
+<div class="side">${label('2.4B · ENGINEERING')}<h2>Engineered for your roof.</h2></div>
+<div class="main">
+<p>Every truss package is designed for your spans, pitch, spacing and loads by a registered design professional, ours or yours, and the drawings go into your permit set.</p>
+<p>Our ICC-ES report covers the members a truss is built from, not the truss as an assembly, so each design is engineered for its project.</p>
+<p>${ph('Who seals our truss drawings, and the usual turnaround: confirm with engineering.')}</p>
+<p>Counting trusses and weight from a span, pitch and spacing is the job of T-03, our truss estimator, now in development.</p>
+</div></div>
 </div></section>
 ${ctaBand({ title: 'Send us the roof.', text: 'Span, pitch, spacing and loads, or just the plans.' })}
 `;
@@ -251,8 +279,13 @@ ${pageHead({
 <p><a href="/library/reading-a-takeoff/">Reading a Mytikas takeoff</a></p></div>
 </div>
 </div></section>
-<section class="section tight"><div class="wrap">
-${stub('Steel outdoors', 'Coating, exposure and detailing guidance for exterior decks, written with our engineer. See Library 3.9.')}
+<section class="section white rule-top"><div class="wrap">
+<div class="cols2">
+<div class="side">${label('2.5C · OUTDOORS')}<h2>Galvanized, and detailed to drain.</h2></div>
+<div class="main">
+<p>Our framing is galvanized: zinc on both faces protects the steel, and protects small cut edges too. Outdoors, the detailing matters as much as the coating: let water drain, keep steel off the ground and away from standing water, and separate it from treated lumber.</p>
+<p><a href="/library/steel-outdoors/">Steel outdoors: coatings and exposure</a></p>
+</div></div>
 </div></section>
 ${ctaBand({ title: 'Size the deck.', text: 'Width, depth, snow load: the joist, the takeoff and a rough budget out.', primary: ['/tools/joist-span-finder/', 'Open the span finder'], secondary: ['/quote/', 'Request a quote'] })}
 `;
@@ -271,8 +304,19 @@ ${pageHead({
 <div class="main"><p>Resort lodges and condominiums, workforce housing, clubhouses and amenity buildings: Mytikas Industries panelizes the whole building in the same factory, engineered by us or built to your engineer's drawings.</p><p><a href="https://www.mytikasindustries.com/custom">Custom buildings at Mytikas Industries</a></p></div>
 </div>
 </div></section>
-<section class="section tight"><div class="wrap">
-${stub('Capabilities', 'Profiles we can run beyond the standard list, longest pieces, minimum orders and lead times for custom work. To confirm with production.')}
+<section class="section white rule-top"><div class="wrap">
+<div class="cols2">
+<div class="side">${label('2.6B · WHAT THE LINES CAN DO')}<h2>Made to order, from the same coil.</h2></div>
+<div class="main">
+<ul class="ticks">
+<li><b>Studs and track</b> 3.5 to 8 in with a 1-5/8 in flange, 20 to 16 gauge, on the FRAMA 7600.</li>
+<li><b>Studs and joists</b> 4 to 14 in with a 2 in flange, 16 to 12 gauge, on the FRAMA 7800.</li>
+<li><b>Cut to length</b>, piece by piece, up to 60 ft for joists.</li>
+<li><b>Formed at the machine:</b> service holes, fastener dimples, swages, notches, lip cuts and truss end cuts; joist-end tabs on 6, 8 and 12 in joists.</li>
+<li><b>Labeled</b> with its part number as it is formed.</li>
+</ul>
+<p>${ph('Minimum order and lead time for custom work, and any profile beyond this list: confirm with production.')}</p>
+</div></div>
 </div></section>
 ${ctaBand({ title: 'Tell us what you need.', text: 'A sketch, a sample or a drawing is enough to start.' })}
 `;

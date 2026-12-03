@@ -43,9 +43,9 @@ const line = `
 <figure>${img('howick-rollers', 'Forming rolls and drive gears inside our Howick FRAMA roll-former', { eager: true, sizes: '(max-width: 900px) 100vw, 55vw' })}${rollerMarks()}</figure>
 <div class="text">
 ${label('SHEET 04 · THE LINE')}
-<h1 style="font-size:56px;line-height:1.02;letter-spacing:-0.03em">We bought the Bugatti of roll formers.</h1>
-<p>When we invested in our light-gauge steel line, we chose Howick FRAMA: precise, capable and fast. It forms, punches, marks and cuts every piece in one pass, so your job arrives on time and to the mil.</p>
-<p class="fine">${ph('"Bugatti" wording pending CMO ruling; see brand bible section 3.')}</p>
+<h1 style="font-size:56px;line-height:1.02;letter-spacing:-0.03em">Formed, punched and cut in one pass.</h1>
+<p>When we invested in our light-gauge steel line, we picked the Bugatti of roll formers: Howick FRAMA. Precise, capable and fast, it forms, punches, marks and cuts every piece in one pass, so your job arrives on time and to the mil.</p>
+<p class="fine">Bugatti is a registered trademark of Bugatti International S.A. Mytikas is not affiliated with or endorsed by Bugatti.</p>
 </div>
 </section>
 
@@ -66,7 +66,7 @@ ${sheetHead({ sheet: '4.1 · WHAT THE MACHINE DOES', title: 'Nobody measures it.
 <div class="cell"><span class="bar"></span>${label('FRAMA 7600 · STUDS, TRUSSES')}<p class="fig">2,624<small>ft/hr</small></p><p class="note">Up to; 3 to 8 in members, 13 forming stages</p></div>
 <div class="cell"><span class="bar"></span>${label('LINES')}<p class="fig">2</p><p class="note">Howick roll-forming lines in Florence</p></div>
 </div></section>
-<div class="wrap"><p class="fine" style="padding:14px 0">Line speeds and ranges are Howick's published maximums for each model (<a class="link" href="https://www.howickltd.com/machines/frama-machines" rel="noopener">howickltd.com</a>); real output varies with the part. ${ph('Confirm our line-up with Eric: FRAMA 7800 + 7600.')}</p></div>
+<div class="wrap"><p class="fine" style="padding:14px 0">Line speeds and ranges are Howick's published maximums for each model (<a class="link" href="https://www.howickltd.com/machines/frama-machines" rel="noopener">howickltd.com</a>); real output varies with the part. Our two lines run the profiles listed under ICC-ES ESR-4576: 3.5 to 8 in studs and track on the 7600, 4 to 14 in members on the 7800.</p></div>
 
 <section class="loop" aria-label="From coil to component">
 <video autoplay muted loop playsinline preload="metadata" poster="/assets/img/poster-coil-to-component.webp" aria-label="Steel moving through the roll-former, punched, cut and assembled into panels and trusses"><source src="/assets/video/loop-coil-to-component.mp4" type="video/mp4"></video>
@@ -106,11 +106,32 @@ ${film({ src: 'coil-to-component', poster: 'poster-coil-to-component', title: 'F
 </div>
 </div></section>
 
-<section class="section tight"><div class="wrap stack">
-${stub('Capacity', 'Line hours, shifts and monthly output in linear feet, for program buyers. To confirm with operations before it is published.')}
-${stub('Quality', 'What we check, where, and what we record for each order. To confirm with operations.')}
+<section class="section white rule-top"><div class="wrap">
+<div class="cols2">
+<div class="side">${label('4.6 · QUALITY')}<h2>Written down, and inspected.</h2></div>
+<div class="main">
+<p>Our quality manual covers studs, tracks, deflection tracks and joists on both lines. ICC-ES inspects the program; the qualifying inspection was on May 19, 2026.</p>
+<ul class="ticks">
+<li><b>Coil in.</b> Every coil's mill certificate is checked before its steel is run.</li>
+<li><b>Machines calibrated</b> on a schedule, and every calibration logged.</li>
+<li><b>Members measured</b> against their profile dimensions.</li>
+<li><b>Packaging checked</b> before an order ships.</li>
+<li><b>Complaints logged</b> and answered; preventive maintenance on a schedule.</li>
+</ul>
+<p>Our profile drawings hold hole positions to 0.5 mm and overall dimensions to 1 mm. ${ph('Confirm these tolerances with production before launch.')}</p>
+</div></div>
+<div class="cols2">
+<div class="side">${label('4.7 · CAPACITY')}<h2>What the line can carry.</h2></div>
+<div class="main">
+<dl class="dl three">
+<div><dt>SHIFTS</dt><dd>${ph('per day')}</dd></div>
+<div><dt>LINE HOURS</dt><dd>${ph('per week')}</dd></div>
+<div><dt>TYPICAL OUTPUT</dt><dd>${ph('lf / month')}</dd></div>
+</dl>
+<p class="fine">${ph('Capacity figures from operations; publish or share under NDA, your call.')}</p>
+</div></div>
 </div></section>
-${ctaBand({ title: 'Put the line to work.', text: 'Send the plans or a cut list. We come back with profile, gauge, price and schedule.' })}
+${ctaBand({ title: 'Put the line to work.', text: 'Send the plans or a cut list. We come back with profile, gauge, price and schedule.', mark: true })}
 `;
 
 // ---------- Builders and GCs ----------
@@ -155,12 +176,12 @@ ${pageHead({
 <section class="section white rule-top"><div class="wrap">
 ${sheetHead({ sheet: '7.4 · TRADE DESK', title: 'Built for repeat work.', lede: 'What a builder who orders from us every month should have. Planned; the team picks what ships first.' })}
 <div class="cards">
-<div class="card planned"><span class="inner"><h3>Trade accounts</h3><p>Account pricing, terms and a named contact for builders who order often.</p></span><span class="foot"><span>7.4A</span><span class="status">STUB</span></span></div>
-<div class="card planned"><span class="inner"><h3>Part numbers</h3><p>One part number per member, on the quote, the label and the invoice.</p></span><span class="foot"><span>7.4B</span><span class="status">PENDING ERIC</span></span></div>
-<div class="card planned"><span class="inner"><h3>Price list</h3><p>Dated prices for standard profiles and lengths, steel only.</p></span><span class="foot"><span>7.4C</span><span class="status">STUB</span></span></div>
-<div class="card planned"><span class="inner"><h3>Estimator feed</h3><p>Takeoffs in a format your estimating software reads. The span finder already downloads a takeoff file.</p></span><span class="foot"><span>7.4D</span><span class="status">STUB</span></span></div>
-<div class="card planned"><span class="inner"><h3>Hardware and fasteners</h3><p>Clips, screws and connectors that go with each package.</p></span><span class="foot"><span>7.4E</span><span class="status">PENDING ERIC</span></span></div>
-<div class="card planned"><span class="inner"><h3>Install guides</h3><p>Short field guides and Sheet-series films for crews new to steel.</p></span><span class="foot"><span>7.4F</span><span class="status">STUB</span></span></div>
+<div class="card planned"><span class="inner"><h3>Trade accounts</h3><p>Account pricing, terms and one named contact for builders who order often. Call (719) 258-9891 to start one. ${ph('Terms and credit application: Eric')}</p></span><span class="foot"><span>7.4A</span><span class="status">BY PHONE</span></span></div>
+<div class="card planned"><span class="inner"><h3>Part numbers</h3><p>One part number per member, on the quote, the label and the invoice. Proposed: MS- plus the SSMA name, for example MS-600S200-54. ${ph('Eric to approve')}</p></span><span class="foot"><span>7.4B</span><span class="status">PENDING ERIC</span></span></div>
+<div class="card planned"><span class="inner"><h3>Price list</h3><p>Dated prices per foot for standard profiles, steel only, from our current pricing matrix. ${ph('Publish after the web markup is settled: 50% or 75%')}</p></span><span class="foot"><span>7.4C</span><span class="status">PENDING MARKUP</span></span></div>
+<div class="card planned"><span class="inner"><h3>Estimator feed</h3><p>Every span finder takeoff already downloads as a spreadsheet file your estimating software can read. ${ph('Other formats on request')}</p></span><span class="foot"><span>7.4D</span><span class="status">LIVE · CSV</span></span></div>
+<div class="card planned"><span class="inner"><h3>Hardware and fasteners</h3><p>Clips, screws and connectors listed with each package, so the order arrives complete. ${ph('Hardware rules: Eric')}</p></span><span class="foot"><span>7.4E</span><span class="status">PENDING ERIC</span></span></div>
+<div class="card planned"><span class="inner"><h3>Install guides</h3><p>One-page field guides and Sheet-series films for crews new to steel, starting with reading a takeoff. <a href="/library/wood-to-steel/">Switching from wood</a></p></span><span class="foot"><span>7.4F</span><span class="status">IN PROGRESS</span></span></div>
 </div>
 </div></section>
 
@@ -220,9 +241,18 @@ ${pageHead({
 <div class="panel">${film({ src: 'dormant-to-production', poster: 'poster-dormant-to-production', title: 'From dormant to production', text: 'How a dormant plant in Florence became our factory.', length: '0:31' })}</div>
 </div></section>
 
-<section class="section tight"><div class="wrap stack">
-${stub('Projects', 'Case studies with scope, schedule and outcome, as they complete. Ascent Church, designed around panelized light-gauge steel, is on the boards.')}
-${stub('Capacity and financials', 'Line capacity and the figures a lender or partner asks for. Shared on request; to confirm what is public.')}
+<section class="section"><div class="wrap">
+<div class="cols2">
+<div class="side">${label('8.4 · PROJECTS')}<h2>On the line, and on the boards.</h2></div>
+<div class="main"><ul class="ticks">
+<li><b>Mytikas cabins.</b> Every Mytikas park model cabin is framed in steel from these lines, on a permanently integrated custom steel chassis.</li>
+<li><b>Ascent Church.</b> A church building designed around panelized light-gauge steel, now on the boards.</li>
+<li>${ph('Case studies with scope, schedule and outcome, added as projects complete.')}</li>
+</ul></div></div>
+<div class="cols2">
+<div class="side">${label('8.5 · DUE DILIGENCE')}<h2>The program packet.</h2></div>
+<div class="main"><p>For lenders, owners and partners, on request: the ICC-ES report and listing, our quality manual summary, the factory inspection record, insurance certificates, line capacity and references.</p>
+<p>${ph('What goes in the packet, and what needs an NDA: confirm with Eric.')}</p></div></div>
 </div></section>
 ${ctaBand({ title: 'Talk to us about a program.', text: 'Bring the plans and the schedule. Factory visits are by appointment.', primary: ['/quote/', 'Start the conversation'], secondary: ['/the-line/', 'See the line'] })}
 `;
@@ -235,6 +265,20 @@ ${pageHead({
   title: 'Every frame is true.',
   lede: 'Two kinds of film from one factory: reveal films that play like a watch or racing film until the last seconds, and the Sheet series, real steel explained by the people who make it.',
 })}
+<section class="section white rule-top"><div class="wrap split">
+<div class="text">${label('9.0 · THE SIGN-OFF')}<h2>Every film ends the same way.</h2>
+<p>Black. The orange line draws across and measures the mark. Then the name. Five seconds, in every film we make, so the signature is the one thing that never changes.</p>
+<ul class="ticks">
+<li><b>Reveal films</b> show no mark and no name until this card.</li>
+<li><b>The Sheet series</b> carries the white mark small in the corner, the sheet number top left.</li>
+<li><b>The mark is never recolored or animated</b>; only the line, the type and the light around it move.</li>
+</ul>
+<p class="fine">${ph('Draft for review: the mark lockup with the Mytikas Steel name needs the CMO yes.')}</p></div>
+<div class="panel stack">
+${film({ src: 'endcard', poster: 'poster-endcard', title: 'End card · draft', text: 'The Mytikas Steel sign-off, 16:9. Silent.', length: '0:05', status: 'DRAFT' })}
+<figure class="figure">${img('frame-sheet-series', 'A Sheet-series frame: the forming rolls with a sheet label top left, a caption bottom left and the white Mytikas mark small in the bottom right corner', { sizes: '(max-width: 900px) 100vw, 55vw' })}<figcaption>SHEET SERIES · MARK AS CORNER BUG · DRAFT FRAME</figcaption></figure>
+</div>
+</div></section>
 <section class="section"><div class="wrap">
 ${sheetHead({ sheet: '9.1 · REVEAL FILMS', title: 'You find out whose it is at the end.', lede: 'Each one opens in another world’s language and turns, in its last seconds, into steel on our line. Every shot is real.' })}
 <div class="films">
@@ -304,7 +348,7 @@ ${pageHead({
 <p>Factory visits are by appointment. <a href="https://www.mytikasindustries.com/careers">Careers at Mytikas</a></p></div>
 <div class="panel">${film({ src: 'dormant-to-production', poster: 'poster-dormant-to-production', title: 'From dormant to production', text: 'How a dormant plant in Florence became our factory.', length: '0:31' })}</div>
 </div></section>
-${ctaBand()}
+${ctaBand({ mark: true })}
 `;
 
 // ---------- Quote ----------
@@ -355,7 +399,7 @@ ${pageHead({ crumbs: [['', 'Privacy']], sheet: 'SHEET 12 · PRIVACY', title: 'Yo
 <li>We never sell your information.</li>
 <li>We contact you only when you ask us to.</li>
 </ul>
-<p>${ph('Analytics and session recording on mytikassteel.com: confirm before launch and match the parent policy.')}</p>
+<p>This site uses no analytics, advertising cookies or session recording. If that changes, this page will say so first and give you a way to decline. ${ph('Decide before launch: add Microsoft Clarity as on mytikasindustries.com, or stay without.')}</p>
 <p><a href="https://www.mytikasindustries.com/privacy">Read the full Mytikas Industries privacy policy</a></p></div>
 </div></div></section>
 `;

@@ -407,3 +407,18 @@ a.card .foot { border-top-color: var(--ink); }
 .loop .still { display: none; }
 @media (max-width: 640px) { .telemetry .fig { font-size: 26px; white-space: normal; } .telemetry .cell { padding-right: 12px; } }
 @media (max-width: 640px) { .staging .wrap > span:last-child { display: none; } }
+
+/* The Mytikas mark (parent's black/white/steel files, never recoloured) */
+.lockup { display: inline-flex; align-items: center; gap: 14px; color: var(--ink); }
+.lockup .mark { width: auto; height: 32px; display: block; }
+.lockup-rule { width: 1px; height: 30px; background: var(--hair); }
+.title-block .stamp { display: flex; gap: 14px; align-items: flex-start; }
+.title-block .stamp img { width: auto; height: 40px; flex: none; }
+.cta-band.black { background: #000000; }
+.cta-band.black .wrap { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 112px; row-gap: 36px; align-items: center; justify-content: start; }
+.cta-band.black .hero-mark { grid-row: 1 / span 2; }
+.cta-band.black .actions { align-self: start; }
+@media (max-width: 700px) { .cta-band.black .wrap { grid-template-columns: 1fr; } .cta-band.black .hero-mark { grid-row: auto; margin-bottom: 8px; } }
+.cta-band .hero-mark { width: auto; height: 240px; flex: none; }
+@media (max-width: 900px) { .cta-band .hero-mark { height: 200px; } }
+@media (max-width: 420px) { .site-header .wrap { gap: 12px; } .lockup { gap: 10px; } .lockup .mark { height: 28px; } .lockup-rule { display: none; } .wordmark .name { letter-spacing: 0.24em; font-size: 15px; } .wordmark .endorse { font-size: 9px; letter-spacing: 0.1em; } }

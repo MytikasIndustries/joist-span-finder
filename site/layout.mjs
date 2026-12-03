@@ -71,9 +71,9 @@ export function card({ href, media = '', title, text, code, status = '', live = 
   }</${tag}>`;
 }
 
-export function ctaBand({ title = 'Send us the plans.', text = 'Standard profiles by the piece, or a whole frame built to your drawings. We come back with profile, gauge, price and schedule.', primary = ['/quote/', 'Request a quote'], secondary = ['/tools/joist-span-finder/', 'Size a frame now'] } = {}) {
-  return `<section class="cta-band" aria-label="Next step"><div class="wrap">
-<div><span class="dash"></span><h2 style="margin-top:24px">${title}</h2><p>${text}</p></div>
+export function ctaBand({ title = 'Send us the plans.', text = 'Standard profiles by the piece, or a whole frame built to your drawings. We come back with profile, gauge, price and schedule.', primary = ['/quote/', 'Request a quote'], secondary = ['/tools/joist-span-finder/', 'Size a frame now'], mark = false } = {}) {
+  return `<section class="cta-band${mark ? ' black' : ''}" aria-label="Next step"><div class="wrap">
+${mark ? '<img class="hero-mark" src="/assets/brand/mark-steel-on-black.png" alt="Mytikas Industries" width="284" height="300" loading="lazy">' : ''}<div><span class="dash"></span><h2 style="margin-top:24px">${title}</h2><p>${text}</p></div>
 <div class="actions"><a class="btn orange" href="${primary[0]}">${primary[1]}</a><a class="btn on-dark" href="${secondary[0]}">${secondary[1]}</a><a class="btn on-dark" href="tel:${SITE.tel}">Call ${SITE.phone}</a></div>
 </div></section>`;
 }
@@ -82,7 +82,7 @@ export function header(current, wrap = 'wrap') {
   return `<a class="skip" href="#main">Skip to content</a>
 <div class="staging" id="staging" hidden><div class="${wrap}"><span><b>STAGING</b> · PRIVATE PREVIEW · NOT THE LIVE SITE</span><span>Text in <span class="ph">[brackets]</span> is a placeholder · dashed boxes are stubs</span></div></div>
 <header class="site-header"><div class="${wrap}">
-<a class="wordmark" href="/" aria-label="Mytikas Steel, home"><span class="name">MYTIKAS <span>STEEL</span></span><span class="endorse">A MYTIKAS INDUSTRIES COMPANY</span></a>
+<a class="lockup" href="/" aria-label="Mytikas Steel, a Mytikas Industries company, home"><img class="mark" src="/assets/brand/mark-black.svg" alt="" width="30" height="32"><span class="lockup-rule" aria-hidden="true"></span><span class="wordmark"><span class="name">MYTIKAS <span>STEEL</span></span><span class="endorse">A MYTIKAS INDUSTRIES COMPANY</span></span></a>
 <button class="menu-toggle" type="button" aria-expanded="false">MENU</button>
 <nav class="nav" aria-label="Main">${NAV.map(([id, href, text]) => `<a href="${href}"${id === current ? ' aria-current="page"' : ''}>${text}</a>`).join('')}</nav>
 <a class="btn orange small cta" href="/quote/">Request a quote</a>
@@ -92,7 +92,7 @@ export function header(current, wrap = 'wrap') {
 export function footer(sheet = '', wrap = 'wrap') {
   return `<footer class="title-block"><div class="${wrap}">
 <div class="grid">
-<div><b>MYTIKAS STEEL</b><br>A Mytikas Industries company<br><a href="https://www.mytikasindustries.com">mytikasindustries.com</a></div>
+<div class="stamp"><img src="/assets/brand/mark-black.svg" alt="Mytikas Industries" width="38" height="40"><span><b>MYTIKAS STEEL</b><br>A Mytikas Industries company<br><a href="https://www.mytikasindustries.com">mytikasindustries.com</a></span></div>
 <div>${SITE.address.join('<br>')}<br>Visits by appointment</div>
 <div><a href="tel:${SITE.tel}">${SITE.phone}</a><br><a href="mailto:${SITE.email}">${SITE.email}</a><br>mytikassteel.com</div>
 <div class="links"><a href="/tools/">Tools</a><a href="/products/">Products</a><a href="/the-line/">The Line</a><a href="/library/">Library</a><a href="/film/">Film</a></div>
@@ -103,11 +103,9 @@ export function footer(sheet = '', wrap = 'wrap') {
 </div></footer>`;
 }
 
-const FAVICON =
-  "data:image/svg+xml," +
-  encodeURIComponent(
-    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" fill="#1c1f22"/><path d="M6 20h20" stroke="#ff5b1f" stroke-width="3"/><path d="M6 15v10M26 15v10" stroke="#ff5b1f" stroke-width="2"/></svg>',
-  );
+const FAVICON_SVG = readFileSync(new URL('./assets/brand/mark-black.svg', import.meta.url), 'utf8')
+  .replace('<g id="mark">', '<style>@media (prefers-color-scheme: dark){path{fill:#ffffff}}</style><g id="mark">');
+const FAVICON = 'data:image/svg+xml,' + encodeURIComponent(FAVICON_SVG);
 
 export const FONTS = `<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

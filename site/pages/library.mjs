@@ -178,30 +178,66 @@ const icc = article({
 <h2>What our report covers.</h2>
 <p>Our cold-formed steel studs, tracks and joists are listed in ICC-ES Evaluation Report ESR-4576, evaluated under the 2021, 2018, 2015 and 2012 International Building Code and International Residential Code, and made in Florence under a quality program inspected by ICC-ES.</p>
 <p><a href="https://icc-es.org/wp-content/uploads/report-directory/ESR-4576.pdf" rel="noopener">Read ESR-4576 at icc-es.org</a></p>
+<h2>The details engineers ask for.</h2>
+<ul>
+<li><b>Listing.</b> The report is held by Howick, the maker of our roll-formers; Mytikas Industries, Florence, Colorado, is an additional listee, added in the June 2026 revision.</li>
+<li><b>Members.</b> Load-bearing and non-load-bearing wall studs, tracks and deflection tracks, and joists.</li>
+<li><b>Steel.</b> ASTM A1003 or A653 structural steel, 33, 50 or 80 ksi, with at least a G60 or AZ50 coating.</li>
+<li><b>Current.</b> Reissued February 2026 and revised June 2026, under an active compliance program; renewal is due February 2027.</li>
+</ul>
 <h2>Panels and trusses.</h2>
-<p>${ph('Engineering to confirm how assembled panels and trusses are documented: members under ESR-4576, assemblies by the engineer of record.')}</p>
+<p>The report covers individual members, not assemblies. Panels and trusses built from listed members are designed for each project by a registered design professional, and their plans and calculations go with your permit.</p>
+<p>See ICC-ES Evaluation Report ESR-4576 at www.icc-es.org.</p>
 ${WARNING}`,
 });
 
 const outdoors = article({
   no: '3.9',
-  type: 'STUB',
   slug: 'steel-outdoors',
   title: 'Steel outdoors: coatings and exposure.',
-  lede: 'How galvanized framing is detailed for decks and other exterior work.',
-  related: [['/products/deck-framing/', 'Deck framing']],
-  body: `${stub('Article', 'Coating designations, what exposure each suits, drainage and ventilation details, cut-end treatment and fastener compatibility. To be written with our engineer before launch.')}
-<p>Our framing is galvanized: a zinc coating protects the steel from corrosion. ${ph('Coating designation by product, e.g. G60 or G90.')}</p>`,
+  lede: 'How galvanized framing holds up outside, and the details that keep it that way.',
+  related: [['/products/deck-framing/', 'Deck framing'], ['/library/icc-es-esr-4576/', 'What ESR-4576 covers']],
+  body: `
+<p>Galvanized steel is coated in zinc. The zinc weathers first, and slowly, protecting the steel under it, and it keeps protecting small cut edges and scratches close by.</p>
+<h2>Reading a coating designation.</h2>
+<p>G60 and G90 name the weight of zinc on both faces together: G60 is 0.60 oz per square foot, G90 is 0.90. More zinc means a longer life in the same exposure. AZ50 is an aluminum-zinc coating in the same family.</p>
+<p>Our ICC-ES report calls for at least G60 (or AZ50) on structural members. The marking on our studs, shown on our framing page, reads G90. ${ph('Our standard coating by product, and whether G90 is standard for deck framing: confirm with production.')}</p>
+<h2>The details matter as much as the zinc.</h2>
+<ul>
+<li><b>Let it drain.</b> Detail the frame so water runs off and out; nothing should hold water.</li>
+<li><b>Keep it up.</b> Keep steel above grade, out of soil and away from standing water.</li>
+<li><b>Separate it from treated lumber.</b> Copper-based wood preservatives attack zinc. Put a barrier between treated wood and steel.</li>
+<li><b>Match the fasteners.</b> Use corrosion-resistant screws suited to the exposure.</li>
+<li><b>Touch up field cuts</b> and scratches with zinc-rich paint.</li>
+<li><b>Watch for salt.</b> De-icing salt and coastal air shorten coating life. Tell us, and we will talk through a heavier coating.</li>
+</ul>
+<p class="callout">Your engineer and building department set the requirement for your exposure; we build to it.</p>
+${WARNING}`,
 });
 
 const wood = article({
   no: '3.10',
-  type: 'STUB',
   slug: 'wood-to-steel',
   title: 'Switching from wood to steel.',
-  lede: 'For framers who know lumber: what changes, what stays the same, and the tools that help.',
-  related: [['/library/reading-an-ssma-code/', 'Reading an SSMA code']],
-  body: `${stub('Article', 'Lumber sizes to steel members, cutting and fastening, crew tools, and what to tell the inspector. Pairs with the proposed T-06 Wood to steel tool (switchtosteel.com).')}`,
+  lede: 'For framers who know lumber: what stays the same, what changes, and how we make the switch easy.',
+  related: [['/library/reading-an-ssma-code/', 'Reading an SSMA code'], ['/library/reading-a-takeoff/', 'Reading a Mytikas takeoff']],
+  body: `
+<h2>What stays the same.</h2>
+<p>The plans, the layout, the spacing (16 or 24 in on center) and the order you build in. A wall is still studs between a top and a bottom plate; a floor is still joists on a rim.</p>
+<h2>What changes.</h2>
+<ul>
+<li><b>Names.</b> Members are named by size, shape and thickness, like 600S162-54, not 2x6. <a href="/library/reading-an-ssma-code/">How to read them</a></li>
+<li><b>Plates become track.</b> Studs sit in a U-shaped track at the top and bottom of the wall.</li>
+<li><b>Screws, not nails.</b> Connections are made with self-drilling screws and a screw gun. ${ph('Screw sizes by connection: from our hardware list or your engineer.')}</li>
+<li><b>The holes are already there.</b> Service holes are punched at the machine. Electricians and plumbers run through them, with bushings or grommets where wiring passes through steel.</li>
+<li><b>Little to cut.</b> We cut every member to length. Where you must cut, use aviation snips or a metal-cutting saw, wear eye and hand protection, and touch up the cut with zinc-rich paint.</li>
+<li><b>No sorting the pile.</b> Steel does not crown, twist or shrink, so every stud is straight and walls stay flat.</li>
+</ul>
+<h2>Talking to the inspector.</h2>
+<p>Bring the engineer's stamped drawings and our ICC-ES report, ESR-4576. <a href="/library/icc-es-esr-4576/">What it covers</a></p>
+<h2>Tools that help.</h2>
+<p>The Joist Span Finder sizes decks and floors today. A wood-to-steel converter (T-06, proposed for switchtosteel.com) would turn the lumber on your plans into the steel member that does the same job, and the Sheet series films will show each step on our floor.</p>
+${WARNING}`,
 });
 
 const index = {
@@ -211,8 +247,7 @@ const index = {
   title: 'Library',
   description: 'Light-gauge steel framing explained in plain words: SSMA codes, gauge and mils, floor feel, snow loads, blocking, point loads and takeoffs.',
   body: `${pageHead({ crumbs: [['', 'Library']], sheet: 'SHEET 03 · LIBRARY', title: 'Specifications, in plain words.', lede: 'How every part is named, how to read it, and how it holds up. Written for the newcomer, checked by the people who make it.' })}
-<section class="section"><div class="wrap">${libraryTable(LIBRARY_INDEX)}<p class="table-note">GUIDE: how it works · SPEC: what is certified · STUB: planned</p></div></section>
-<section class="section tight"><div class="wrap">${stub('More sheets', 'Fastening and screw patterns · Openings and headers · Sound and fire assemblies · Working with inspectors. Proposed; the team picks the order.')}</div></section>
+<section class="section"><div class="wrap">${libraryTable(LIBRARY_INDEX)}<p class="table-note">GUIDE: how it works · SPEC: what is certified · PLANNED: next sheets; the team picks the order</p></div></section>
 ${ctaBand()}`,
 };
 

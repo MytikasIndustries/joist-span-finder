@@ -202,5 +202,21 @@
 "trusses-stacked": [
 1600,
 1056
+],
+"poster-endcard": [
+1600,
+900
+],
+"poster-endcard-800": [
+800,
+450
+],
+"frame-sheet-series": [
+1600,
+900
+],
+"frame-sheet-series-800": [
+800,
+450
 ]
 }

@@ -10,8 +10,12 @@ export const LIBRARY_INDEX = [
   ['3.6', '/library/point-loads/', 'Point loads: the hot tub question', 'GUIDE'],
   ['3.7', '/library/reading-a-takeoff/', 'Reading a Mytikas takeoff', 'GUIDE'],
   ['3.8', '/library/icc-es-esr-4576/', 'ICC-ES Certified: what ESR-4576 covers', 'SPEC'],
-  ['3.9', '/library/steel-outdoors/', 'Steel outdoors: coatings and exposure', 'STUB'],
-  ['3.10', '/library/wood-to-steel/', 'Switching from wood to steel', 'STUB'],
+  ['3.9', '/library/steel-outdoors/', 'Steel outdoors: coatings and exposure', 'GUIDE'],
+  ['3.10', '/library/wood-to-steel/', 'Switching from wood to steel', 'GUIDE'],
+  ['3.11', '', 'Fastening and screw patterns', 'PLANNED'],
+  ['3.12', '', 'Openings and headers', 'PLANNED'],
+  ['3.13', '', 'Sound and fire-rated assemblies', 'PLANNED'],
+  ['3.14', '', 'Working with your building inspector', 'PLANNED'],
 ];
 
 export const TOOL_CARDS = (all = false) => {
@@ -45,7 +49,7 @@ export const PRODUCT_CARDS = () =>
 
 export const libraryTable = (rows = LIBRARY_INDEX) => `<div class="table-scroll"><table class="spec">
 <thead><tr><th style="width:72px">NO.</th><th>TITLE</th><th style="width:90px">TYPE</th></tr></thead>
-<tbody>${rows.map(([n, href, title, type]) => `<tr><td class="mono">${n}</td><td><a href="${href}">${title}</a></td><td class="type">${type}</td></tr>`).join('')}</tbody>
+<tbody>${rows.map(([n, href, title, type]) => `<tr><td class="mono">${n}</td><td>${href ? `<a href="${href}">${title}</a>` : `<span class="muted">${title}</span>`}</td><td class="type">${type}</td></tr>`).join('')}</tbody>
 </table></div>`;
 
 const body = `
@@ -127,7 +131,7 @@ ${label('SHEET 05 · LIBRARY')}
 <figure>${img('howick-rollers', 'Forming rolls and drive gears inside our Howick FRAMA roll-former', { sizes: '(max-width: 900px) 100vw, 55vw' })}${rollerMarks()}</figure>
 <div class="text">
 ${label('SHEET 06 · THE LINE')}
-<h2>We bought the Bugatti of roll formers.</h2>
+<h2>Formed to within half a millimeter.</h2>
 <p>When we invested in our light-gauge steel line, we chose Howick FRAMA: precise, capable and fast. It forms, punches, marks and cuts every piece in one pass, so your job arrives on time and to the mil.</p>
 <dl class="dl">
 <div><dt>FRAMA 7800 · JOISTS</dt><dd>2,460 ft/hr</dd></div>
@@ -135,12 +139,12 @@ ${label('SHEET 06 · THE LINE')}
 <div><dt>ACCURACY</dt><dd>0.5 mm</dd></div>
 <div class="hot"><dt>IN ONE PASS</dt><dd>Form · punch · cut</dd></div>
 </dl>
-<p class="fine">Line speeds are Howick's published maximums; real output varies with the part. ${ph('Line-up to confirm with Eric: FRAMA 7800 + 7600. "Bugatti" wording pending CMO ruling.')}</p>
+<p class="fine">Line speeds are Howick's published maximums; real output varies with the part.</p>
 <a class="arrow-link" href="/the-line/">Inside the line</a>
 </div>
 </section>
 
-${ctaBand()}
+${ctaBand({ mark: true })}
 `;
 
 export default [
