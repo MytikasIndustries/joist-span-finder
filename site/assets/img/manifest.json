@@ -1,0 +1,206 @@
+{
+"crew-panels-800": [
+800,
+541
+],
+"crew-panels": [
+1600,
+1082
+],
+"dormant-plant-800": [
+800,
+450
+],
+"dormant-plant": [
+1600,
+900
+],
+"factory-aerial-800": [
+800,
+450
+],
+"factory-aerial": [
+1600,
+900
+],
+"factory-bay-800": [
+800,
+618
+],
+"factory-bay": [
+1600,
+1237
+],
+"factory-floor-trusses-800": [
+800,
+450
+],
+"factory-floor-trusses": [
+1600,
+900
+],
+"floor-panel-800": [
+800,
+534
+],
+"floor-panel": [
+1600,
+1067
+],
+"framing-interior-800": [
+800,
+533
+],
+"framing-interior": [
+1600,
+1066
+],
+"hero-punched-joists-800": [
+800,
+422
+],
+"hero-punched-joists": [
+1600,
+844
+],
+"howick-lines-800": [
+800,
+432
+],
+"howick-lines": [
+1600,
+864
+],
+"howick-operator-800": [
+800,
+607
+],
+"howick-operator": [
+1600,
+1214
+],
+"howick-rollers-800": [
+800,
+412
+],
+"howick-rollers-full": [
+2400,
+1236
+],
+"howick-rollers": [
+1600,
+824
+],
+"panels-crated-800": [
+800,
+269
+],
+"panels-crated": [
+1400,
+470
+],
+"panels-line-800": [
+800,
+329
+],
+"panels-line": [
+1600,
+659
+],
+"poster-coil-to-component-800": [
+800,
+450
+],
+"poster-coil-to-component": [
+1600,
+900
+],
+"poster-dormant-to-production-800": [
+800,
+450
+],
+"poster-dormant-to-production": [
+1600,
+900
+],
+"poster-howick-advantage-800": [
+800,
+450
+],
+"poster-howick-advantage": [
+1600,
+900
+],
+"poster-inside-the-factory-800": [
+800,
+450
+],
+"poster-inside-the-factory": [
+1600,
+900
+],
+"poster-the-frame-800": [
+800,
+450
+],
+"poster-the-frame": [
+1600,
+900
+],
+"punch-cut-800": [
+800,
+450
+],
+"punch-cut": [
+1600,
+900
+],
+"punched-joists-800": [
+800,
+746
+],
+"punched-joists": [
+1600,
+1493
+],
+"roll-forming-stations-800": [
+800,
+600
+],
+"roll-forming-stations": [
+1600,
+1200
+],
+"roof-trusses-800": [
+800,
+533
+],
+"roof-trusses": [
+1600,
+1066
+],
+"steel-coils-800": [
+800,
+432
+],
+"steel-coils": [
+1600,
+864
+],
+"studs-holes-800": [
+800,
+1066
+],
+"studs-holes": [
+1600,
+2133
+],
+"trusses-stacked-800": [
+800,
+528
+],
+"trusses-stacked": [
+1600,
+1056
+]
+}

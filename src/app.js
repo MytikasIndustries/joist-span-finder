@@ -22,9 +22,9 @@ import { isProjectQuery, projectToQuery, stiffenerDetail } from './project.js';
 // The private preview build sets this: it has no real address, so share
 // links, printing and quote requests are shown but not live.
 const PREVIEW = globalThis.SPAN_FINDER_PREVIEW === true;
-// Branch previews on Cloudflare (name.mytikas-spans.pages.dev) work fully,
-// except that quote requests are not sent to the sales team.
-const QUOTES_OFF = PREVIEW || /\.mytikas-spans\.pages\.dev$/.test(location.hostname);
+// Every address except the live site (branch previews, staging, local copies)
+// works fully, except that quote requests are not sent to the sales team.
+const QUOTES_OFF = PREVIEW || location.hostname !== 'mytikassteel.com';
 
 const $ = (id) => document.getElementById(id);
 const form = $('inputs');

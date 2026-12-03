@@ -1,4 +1,16 @@
-# Mytikas Joist Span Finder
+# mytikassteel.com
+
+The Mytikas Steel website and its tools. The site pages live in `site/`
+(`site/pages/*.mjs` hold the copy; `site/layout.mjs` the header, footer and
+components; `site/assets/` the styles, images and video). The Joist Span
+Finder below is published inside it at `/tools/joist-span-finder/`; links made
+when it was the home page (`/?mode=…`, `/?use=…`) forward there.
+
+Branches: `main` is the live site. `staging` is the private preview at
+staging.mytikassteel.com (Cloudflare Access sign-in). Quote requests are sent
+to the sales team only from https://mytikassteel.com.
+
+## Joist Span Finder
 
 A free, public web page for GCs, contractors and engineers: describe the floor
 and the span, and it lists the Mytikas Steel 2" flange (S200) floor joists that
@@ -33,13 +45,15 @@ test proves that every heavier table allows equal or shorter spans.
 | `scripts/extract-workbook.mjs` | Rebuilds the data from the workbook exports |
 | `src/quote.js` | Checks quote requests and writes the note for sales |
 | `functions/api/quote.js` | Sends quote requests to Go High Level (runs on Cloudflare) |
-| `scripts/build.mjs` | Builds `dist/index.html`, one self-contained file |
+| `scripts/build.mjs` | Builds the site and the span finder into `dist/` |
+| `site/` | The Mytikas Steel site: pages, layout, styles, images, video |
+| `functions/_middleware.js` | Old-address and old-link forwarding; no indexing off the live address |
 
 No packages to install. Node 20 or later.
 
 ```sh
 npm test        # checks every value against the workbook
-npm run build   # writes dist/index.html
+npm run build   # writes the site and the span finder to dist/
 ```
 
 ## Updating the numbers
